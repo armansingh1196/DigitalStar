@@ -26,7 +26,7 @@ export default function Navbar() {
   return (
     <nav
       className={`fixed top-0 w-full z-50 transition-all duration-500 ${
-        scrolled ? "glass-strong shadow-lg shadow-black/20" : "bg-transparent"
+        scrolled ? "bg-[#08080F]/95 backdrop-blur-2xl border-b border-white/[0.05] shadow-lg shadow-black/40" : "bg-transparent"
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
@@ -74,7 +74,7 @@ export default function Navbar() {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
-            className="md:hidden glass-strong overflow-hidden"
+            className="md:hidden bg-[#08080F] border-b border-white/[0.05] shadow-2xl overflow-hidden"
           >
             <div className="px-6 pt-2 pb-8 space-y-1">
               {links.map((link) => (

@@ -32,15 +32,15 @@ export default function AboutSection() {
           </motion.div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3 md:gap-4">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-4">
           {cards.map((card, idx) => (
-            <motion.div key={card.title} initial={{ opacity: 0, y: 25 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: idx * 0.08 }} className="glass rounded-2xl p-4 md:p-5 hover:bg-white/[0.06] transition-all duration-300 group cursor-default flex flex-row md:flex-col items-center md:items-start gap-4 md:gap-0">
-              <div className="w-10 h-10 md:w-10 md:h-10 rounded-xl flex items-center justify-center flex-shrink-0 md:mb-4" style={{ background: `${card.accent}15` }}>
-                <card.icon className="w-5 h-5" style={{ color: card.accent }} />
+            <motion.div key={card.title} initial={{ opacity: 0, y: 25 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: idx * 0.08 }} className="glass rounded-2xl p-3 md:p-5 hover:bg-white/[0.06] transition-all duration-300 group cursor-default flex flex-col items-center md:items-start text-center md:text-left">
+              <div className="w-8 h-8 md:w-10 md:h-10 rounded-xl flex items-center justify-center flex-shrink-0 mb-2 md:mb-4" style={{ background: `${card.accent}15` }}>
+                <card.icon className="w-4 h-4 md:w-5 md:h-5" style={{ color: card.accent }} />
               </div>
-              <div className="flex-1 text-left">
-                <h3 className="text-[13px] md:text-base font-bold text-white mb-0.5 md:mb-1.5 tracking-tight">{card.title}</h3>
-                <p className="text-[11px] md:text-xs text-[#94A3B8] leading-relaxed">{card.desc}</p>
+              <div className="flex-1">
+                <h3 className="text-[11px] sm:text-[13px] md:text-base font-bold text-white md:mb-1.5 tracking-tight">{card.title}</h3>
+                <p className="hidden md:block text-[11px] md:text-xs text-[#94A3B8] leading-relaxed">{card.desc}</p>
               </div>
             </motion.div>
           ))}

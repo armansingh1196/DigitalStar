@@ -185,7 +185,7 @@ export default function HeroSection() {
             <motion.div
               animate={{ y: [-5, 5, -5] }}
               transition={{ repeat: Infinity, duration: 4, ease: "easeInOut" }}
-              className="absolute -top-4 -right-2 md:-right-6 glass-gold glow-gold rounded-xl px-4 py-3 text-center"
+              className="absolute -top-4 -right-2 md:-right-6 bg-[#08080F]/90 backdrop-blur-2xl border border-[#FFB703]/20 glow-gold rounded-xl px-4 py-3 text-center shadow-xl"
             >
               <div className="text-xl font-black text-gradient-gold">23.3M+</div>
               <div className="text-[9px] text-[#94A3B8] uppercase tracking-widest font-semibold mt-0.5">Followers</div>
@@ -195,7 +195,7 @@ export default function HeroSection() {
             <motion.div
               animate={{ y: [4, -4, 4] }}
               transition={{ repeat: Infinity, duration: 5, ease: "easeInOut" }}
-              className="absolute -bottom-2 -left-2 md:-left-6 glass-accent glow-red rounded-xl px-4 py-3 text-center"
+              className="absolute -bottom-2 -left-2 md:-left-6 bg-[#08080F]/90 backdrop-blur-2xl border border-[#E63946]/20 glow-red rounded-xl px-4 py-3 text-center shadow-xl"
             >
               <div className="text-xl font-black text-gradient-red">₹199</div>
               <div className="text-[9px] text-[#94A3B8] uppercase tracking-widest font-semibold mt-0.5">Entry Fee</div>
