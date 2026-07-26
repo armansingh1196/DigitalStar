@@ -95,7 +95,7 @@ export default function SponsorshipSection() {
           <p className="text-lg md:text-xl text-[#94A3B8]/60 mb-4 md:mb-6" style={{ fontFamily: "var(--font-caveat)" }}>
             Put your brand in the spotlight
           </p>
-          <p className="text-[#94A3B8] text-[13px] md:text-sm max-w-xl mx-auto mb-5 md:mb-6">
+          <p className="text-[#94A3B8] text-[13px] md:text-sm max-w-xl mx-auto mb-5 md:mb-6 text-justify md:text-center">
             Promote your business in front of thousands of attendees and millions through social media visibility.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">

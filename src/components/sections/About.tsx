@@ -26,7 +26,7 @@ export default function AboutSection() {
           <motion.p initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1 }} className="text-xl md:text-2xl mt-1 text-[#FF6B6B]/50" style={{ fontFamily: "var(--font-caveat)" }}>
             Where creators, brands & dreamers collide
           </motion.p>
-          <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.15 }} className="text-[#94A3B8] space-y-2 md:space-y-3 text-[13px] md:text-sm leading-relaxed mt-5 md:mt-6">
+          <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.15 }} className="text-[#94A3B8] space-y-2 md:space-y-3 text-[13px] md:text-sm leading-relaxed mt-5 md:mt-6 text-justify md:text-center">
             <p>Digital Star Session 2 is Dhanbad&apos;s premier event celebrating the booming creator economy. We bring together the brightest minds in digital creation, marketing, and entrepreneurship under one roof.</p>
             <p>Whether you&apos;re an aspiring influencer looking for guidance, a business owner seeking brand visibility, or simply a fan wanting to meet your idols — this event is designed for you.</p>
           </motion.div>
@@ -34,12 +34,14 @@ export default function AboutSection() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3 md:gap-4">
           {cards.map((card, idx) => (
-            <motion.div key={card.title} initial={{ opacity: 0, y: 25 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: idx * 0.08 }} className="glass rounded-2xl p-4 md:p-5 hover:bg-white/[0.06] transition-all duration-300 group cursor-default">
-              <div className="w-8 h-8 md:w-10 md:h-10 rounded-xl flex items-center justify-center mb-3 md:mb-4" style={{ background: `${card.accent}15` }}>
-                <card.icon className="w-4 h-4 md:w-5 md:h-5" style={{ color: card.accent }} />
+            <motion.div key={card.title} initial={{ opacity: 0, y: 25 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: idx * 0.08 }} className="glass rounded-2xl p-4 md:p-5 hover:bg-white/[0.06] transition-all duration-300 group cursor-default flex flex-row md:flex-col items-center md:items-start gap-4 md:gap-0">
+              <div className="w-10 h-10 md:w-10 md:h-10 rounded-xl flex items-center justify-center flex-shrink-0 md:mb-4" style={{ background: `${card.accent}15` }}>
+                <card.icon className="w-5 h-5" style={{ color: card.accent }} />
               </div>
-              <h3 className="text-sm md:text-base font-bold text-white mb-1.5 tracking-tight">{card.title}</h3>
-              <p className="text-[11px] md:text-xs text-[#94A3B8] leading-relaxed">{card.desc}</p>
+              <div className="flex-1 text-left">
+                <h3 className="text-[13px] md:text-base font-bold text-white mb-0.5 md:mb-1.5 tracking-tight">{card.title}</h3>
+                <p className="text-[11px] md:text-xs text-[#94A3B8] leading-relaxed">{card.desc}</p>
+              </div>
             </motion.div>
           ))}
         </div>

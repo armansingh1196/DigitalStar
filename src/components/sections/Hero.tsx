@@ -100,7 +100,7 @@ export default function HeroSection() {
             </div>
 
             {/* Description */}
-            <p className="text-sm md:text-base text-[#94A3B8] max-w-md leading-relaxed font-light">
+            <p className="text-sm md:text-base text-[#94A3B8] max-w-md leading-relaxed font-light text-justify md:text-left mx-auto lg:mx-0">
               Meet India&apos;s top digital creators, network with entrepreneurs, learn from industry experts, and experience an unforgettable evening.
             </p>
 

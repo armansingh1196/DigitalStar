@@ -48,7 +48,7 @@ export default function GuestSection() {
             </div>
 
             <div className="glass-accent rounded-2xl p-4 md:p-5">
-              <p className="text-[13px] md:text-base text-[#FF6B6B] leading-relaxed italic font-light">
+              <p className="text-[13px] md:text-base text-[#FF6B6B] leading-relaxed italic font-light text-justify md:text-left">
                 &ldquo;One of India&apos;s leading digital creators inspiring millions through engaging content and entrepreneurship.&rdquo;
               </p>
             </div>

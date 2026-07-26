@@ -51,7 +51,7 @@ export default function FAQSection() {
                     exit={{ height: 0, opacity: 0 }}
                     transition={{ duration: 0.25 }}
                   >
-                    <div className="px-4 md:px-5 pb-3.5 md:pb-4 text-[#94A3B8] text-[13px] md:text-sm leading-relaxed border-t border-white/[0.06] pt-3">
+                    <div className="px-4 md:px-5 pb-3.5 md:pb-4 text-[#94A3B8] text-[13px] md:text-sm leading-relaxed border-t border-white/[0.06] pt-3 text-justify">
                       {faq.a}
                     </div>
                   </motion.div>
