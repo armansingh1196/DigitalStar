@@ -1,0 +1,49 @@
+"use client";
+
+import { motion } from "framer-motion";
+import { Mic2, Users, Camera, Briefcase } from "lucide-react";
+
+const cards = [
+  { title: "Live Sessions", icon: Mic2, desc: "Learn directly from top creators sharing their journey and secrets to success.", accent: "#E63946" },
+  { title: "Networking", icon: Users, desc: "Connect with thousands of like-minded individuals, creators, and entrepreneurs.", accent: "#FFB703" },
+  { title: "Meet Creators", icon: Camera, desc: "Get a chance to meet your favorite digital stars and click memorable photos.", accent: "#FB8500" },
+  { title: "Business Opportunities", icon: Briefcase, desc: "Discover brand collaborations, sponsorships, and growth strategies.", accent: "#E63946" },
+];
+
+export default function AboutSection() {
+  return (
+    <section id="about" className="min-h-[100dvh] flex items-center py-16 relative overflow-hidden">
+      <div className="absolute top-0 right-1/4 w-[500px] h-[500px] bg-[#E63946]/6 rounded-full blur-[150px]" />
+
+      <div className="max-w-7xl mx-auto px-6 lg:px-8 relative z-10 w-full">
+        <div className="text-center max-w-3xl mx-auto mb-12">
+          <motion.p initial={{ opacity: 0, y: 10 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-xs font-semibold text-[#E63946] uppercase tracking-widest mb-3">
+            About the Event
+          </motion.p>
+          <motion.h2 initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-3xl md:text-4xl font-extrabold text-white mb-2 tracking-tight">
+            What is <span className="text-gradient-gold">Digital Star Session 2</span>?
+          </motion.h2>
+          <motion.p initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1 }} className="text-2xl mt-1 text-[#FF6B6B]/50" style={{ fontFamily: "var(--font-caveat)" }}>
+            Where creators, brands & dreamers collide
+          </motion.p>
+          <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.15 }} className="text-[#94A3B8] space-y-3 text-sm leading-relaxed mt-6">
+            <p>Digital Star Session 2 is Dhanbad&apos;s premier event celebrating the booming creator economy. We bring together the brightest minds in digital creation, marketing, and entrepreneurship under one roof.</p>
+            <p>Whether you&apos;re an aspiring influencer looking for guidance, a business owner seeking brand visibility, or simply a fan wanting to meet your idols — this event is designed for you.</p>
+          </motion.div>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+          {cards.map((card, idx) => (
+            <motion.div key={card.title} initial={{ opacity: 0, y: 25 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: idx * 0.08 }} className="glass rounded-2xl p-5 hover:bg-white/[0.06] transition-all duration-300 group cursor-default">
+              <div className="w-10 h-10 rounded-xl flex items-center justify-center mb-4" style={{ background: `${card.accent}15` }}>
+                <card.icon className="w-5 h-5" style={{ color: card.accent }} />
+              </div>
+              <h3 className="text-base font-bold text-white mb-1.5 tracking-tight">{card.title}</h3>
+              <p className="text-xs text-[#94A3B8] leading-relaxed">{card.desc}</p>
+            </motion.div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
