@@ -6,7 +6,7 @@ import { InstagramIcon } from "@/components/ui/SocialIcons";
 
 export default function GuestSection() {
   return (
-    <section className="min-h-[100dvh] flex items-center py-12 md:py-16 relative overflow-hidden">
+    <section className="py-16 md:py-24 relative overflow-hidden">
       <div className="absolute bottom-0 left-1/4 w-[600px] h-[600px] bg-[#FFB703]/6 rounded-full blur-[160px]" />
       <div className="absolute top-1/2 right-0 w-[400px] h-[400px] bg-[#E63946]/8 rounded-full blur-[140px]" />
 

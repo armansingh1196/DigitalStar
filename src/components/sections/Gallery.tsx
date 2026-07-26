@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 
 export default function GallerySection() {
   return (
-    <section id="gallery" className="min-h-[100dvh] flex items-center py-12 md:py-16 relative overflow-hidden">
+    <section id="gallery" className="py-16 md:py-24 relative overflow-hidden">
       <div className="absolute bottom-0 right-1/4 w-[400px] h-[400px] bg-[#FB8500]/6 rounded-full blur-[140px]" />
 
       <div className="max-w-7xl mx-auto px-6 lg:px-8 relative z-10 w-full">

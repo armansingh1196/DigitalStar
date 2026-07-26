@@ -14,7 +14,7 @@ const reasons = [
 
 export default function WhyAttendSection() {
   return (
-    <section className="min-h-[100dvh] flex items-center py-16 relative overflow-hidden">
+    <section className="py-16 md:py-24 relative overflow-hidden">
       <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[#E63946]/6 rounded-full blur-[150px]" />
       <div className="absolute bottom-0 left-1/3 w-[400px] h-[400px] bg-[#FFB703]/5 rounded-full blur-[130px]" />
 

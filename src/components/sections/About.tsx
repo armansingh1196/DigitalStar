@@ -12,7 +12,7 @@ const cards = [
 
 export default function AboutSection() {
   return (
-    <section id="about" className="min-h-[100dvh] flex items-center py-12 md:py-16 relative overflow-hidden">
+    <section id="about" className="py-16 md:py-24 relative overflow-hidden">
       <div className="absolute top-0 right-1/4 w-[500px] h-[500px] bg-[#E63946]/6 rounded-full blur-[150px]" />
 
       <div className="max-w-7xl mx-auto px-6 lg:px-8 relative z-10 w-full">

@@ -77,7 +77,7 @@ export default function TicketSection() {
   };
 
   return (
-    <section id="tickets" className="min-h-[100dvh] flex items-center py-12 md:py-16 relative overflow-hidden">
+    <section id="tickets" className="py-16 md:py-24 relative overflow-hidden">
       <div className="absolute top-1/3 left-0 w-[500px] h-[500px] bg-[#E63946]/10 rounded-full blur-[160px]" />
       <div className="absolute bottom-0 right-1/4 w-[400px] h-[400px] bg-[#FFB703]/8 rounded-full blur-[140px]" />
 

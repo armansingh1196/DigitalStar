@@ -5,7 +5,7 @@ import { InstagramIcon } from "@/components/ui/SocialIcons";
 
 export default function ContactSection() {
   return (
-    <section id="contact" className="min-h-[100dvh] flex items-center py-12 md:py-16 relative overflow-hidden">
+    <section id="contact" className="py-16 md:py-24 relative overflow-hidden">
       <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-[#FFB703]/6 rounded-full blur-[150px]" />
 
       <div className="max-w-7xl mx-auto px-6 lg:px-8 relative z-10 w-full">

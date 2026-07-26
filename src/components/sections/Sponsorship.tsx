@@ -81,7 +81,7 @@ export default function SponsorshipSection() {
   };
 
   return (
-    <section id="sponsors" className="min-h-[100dvh] flex items-center py-12 md:py-16 relative overflow-hidden">
+    <section id="sponsors" className="py-16 md:py-24 relative overflow-hidden">
       <div className="absolute top-1/4 right-0 w-[500px] h-[500px] bg-[#FFB703]/6 rounded-full blur-[150px]" />
       <div className="absolute bottom-1/4 left-0 w-[400px] h-[400px] bg-[#E63946]/8 rounded-full blur-[140px]" />
 

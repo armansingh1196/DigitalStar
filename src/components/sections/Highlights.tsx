@@ -16,7 +16,7 @@ const highlights = [
 
 export default function HighlightsSection() {
   return (
-    <section id="highlights" className="min-h-[100dvh] flex items-center py-12 md:py-16 relative overflow-hidden">
+    <section id="highlights" className="py-16 md:py-24 relative overflow-hidden">
       <div className="absolute top-1/2 left-0 w-[400px] h-[400px] bg-[#FB8500]/6 rounded-full blur-[140px]" />
       <div className="max-w-7xl mx-auto px-6 lg:px-8 relative z-10 w-full">
         <div className="text-center mb-8 md:mb-10">
