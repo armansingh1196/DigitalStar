@@ -81,21 +81,21 @@ export default function SponsorshipSection() {
   };
 
   return (
-    <section id="sponsors" className="min-h-[100dvh] flex items-center py-16 relative overflow-hidden">
+    <section id="sponsors" className="min-h-[100dvh] flex items-center py-12 md:py-16 relative overflow-hidden">
       <div className="absolute top-1/4 right-0 w-[500px] h-[500px] bg-[#FFB703]/6 rounded-full blur-[150px]" />
       <div className="absolute bottom-1/4 left-0 w-[400px] h-[400px] bg-[#E63946]/8 rounded-full blur-[140px]" />
 
       <div className="max-w-7xl mx-auto px-6 lg:px-8 relative z-10 w-full">
         {/* Intro */}
-        <div className="text-center max-w-3xl mx-auto mb-10">
-          <p className="text-xs font-semibold text-[#FFB703] uppercase tracking-widest mb-3">For Businesses</p>
-          <h2 className="text-3xl md:text-4xl font-extrabold text-white mb-2 tracking-tight">
+        <div className="text-center max-w-3xl mx-auto mb-8 md:mb-10">
+          <p className="text-[10px] md:text-xs font-semibold text-[#FFB703] uppercase tracking-widest mb-2 md:mb-3">For Businesses</p>
+          <h2 className="text-2xl md:text-3xl lg:text-4xl font-extrabold text-white mb-1.5 md:mb-2 tracking-tight">
             Become a <span className="text-gradient-gold">Sponsor</span>
           </h2>
-          <p className="text-xl text-[#94A3B8]/60 mb-6" style={{ fontFamily: "var(--font-caveat)" }}>
+          <p className="text-lg md:text-xl text-[#94A3B8]/60 mb-4 md:mb-6" style={{ fontFamily: "var(--font-caveat)" }}>
             Put your brand in the spotlight
           </p>
-          <p className="text-[#94A3B8] text-sm max-w-xl mx-auto mb-6">
+          <p className="text-[#94A3B8] text-[13px] md:text-sm max-w-xl mx-auto mb-5 md:mb-6">
             Promote your business in front of thousands of attendees and millions through social media visibility.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
@@ -120,7 +120,7 @@ export default function SponsorshipSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: idx * 0.1 }}
-              className={`glass rounded-3xl p-6 flex flex-col relative transition-all duration-300 hover:bg-white/[0.06] ${pkg.popular ? "ring-1 ring-[#FFB703]/30" : ""}`}
+              className={`glass rounded-3xl p-5 md:p-6 flex flex-col relative transition-all duration-300 hover:bg-white/[0.06] ${pkg.popular ? "ring-1 ring-[#FFB703]/30" : ""}`}
               style={{ boxShadow: pkg.popular ? `0 0 40px ${pkg.glow}` : "none" }}
             >
               {pkg.popular && (
@@ -131,10 +131,10 @@ export default function SponsorshipSection() {
               <p className="text-[10px] font-semibold uppercase tracking-widest mb-1" style={{ color: pkg.accent }}>
                 {pkg.name} Sponsor
               </p>
-              <div className="text-2xl font-black text-white mb-4 tracking-tight">{pkg.price}</div>
-              <ul className="space-y-2 mb-6 flex-grow">
+              <div className="text-xl md:text-2xl font-black text-white mb-3 md:mb-4 tracking-tight">{pkg.price}</div>
+              <ul className="space-y-1.5 md:space-y-2 mb-5 md:mb-6 flex-grow">
                 {pkg.features.map((f, i) => (
-                  <li key={i} className="flex items-start gap-2.5 text-[#94A3B8] text-sm">
+                  <li key={i} className="flex items-start gap-2.5 text-[#94A3B8] text-[13px] md:text-sm">
                     <Check className="w-4 h-4 mt-0.5 flex-shrink-0" style={{ color: pkg.accent }} />
                     <span>{f}</span>
                   </li>
@@ -155,18 +155,18 @@ export default function SponsorshipSection() {
         </div>
 
         {/* Benefits Grid */}
-        <div className="text-center mb-8">
-          <h3 className="text-xl font-bold text-white tracking-tight">
+        <div className="text-center mb-6 md:mb-8">
+          <h3 className="text-lg md:text-xl font-bold text-white tracking-tight">
             Sponsorship <span className="text-gradient-red">Benefits</span>
           </h3>
         </div>
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
           {benefits.map((b, idx) => (
-            <div key={idx} className="glass rounded-2xl p-5 text-center flex flex-col items-center hover:bg-white/[0.06] transition-colors">
-              <div className="w-10 h-10 rounded-xl flex items-center justify-center mb-3" style={{ background: `${b.accent}12` }}>
-                <b.icon className="w-5 h-5" style={{ color: b.accent }} />
+            <div key={idx} className="glass rounded-2xl p-3 md:p-5 text-center flex flex-col items-center hover:bg-white/[0.06] transition-colors">
+              <div className="w-8 h-8 md:w-10 md:h-10 rounded-xl flex items-center justify-center mb-2 md:mb-3" style={{ background: `${b.accent}12` }}>
+                <b.icon className="w-4 h-4 md:w-5 md:h-5" style={{ color: b.accent }} />
               </div>
-              <h4 className="text-xs font-semibold text-white">{b.title}</h4>
+              <h4 className="text-[11px] md:text-xs font-semibold text-white">{b.title}</h4>
             </div>
           ))}
         </div>

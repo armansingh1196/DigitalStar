@@ -51,14 +51,14 @@ export default function TicketSection() {
   };
 
   return (
-    <section id="tickets" className="min-h-[100dvh] flex items-center py-16 relative overflow-hidden">
+    <section id="tickets" className="min-h-[100dvh] flex items-center py-12 md:py-16 relative overflow-hidden">
       <div className="absolute top-1/3 left-0 w-[500px] h-[500px] bg-[#E63946]/10 rounded-full blur-[160px]" />
       <div className="absolute bottom-0 right-1/4 w-[400px] h-[400px] bg-[#FFB703]/8 rounded-full blur-[140px]" />
 
       <div className="max-w-4xl mx-auto px-6 lg:px-8 relative z-10 w-full">
-        <div className="text-center mb-8">
-          <p className="text-xs font-semibold text-[#FFB703] uppercase tracking-widest mb-3">Grab Your Pass</p>
-          <h2 className="text-3xl md:text-4xl font-extrabold text-white tracking-tight">
+        <div className="text-center mb-6 md:mb-8">
+          <p className="text-[10px] md:text-xs font-semibold text-[#FFB703] uppercase tracking-widest mb-2 md:mb-3">Grab Your Pass</p>
+          <h2 className="text-2xl md:text-3xl lg:text-4xl font-extrabold text-white tracking-tight">
             Get Your <span className="text-gradient-gold">Ticket</span>
           </h2>
         </div>
@@ -66,35 +66,35 @@ export default function TicketSection() {
         <div className="glass-strong rounded-3xl overflow-hidden glow-red">
           <div className="grid grid-cols-1 md:grid-cols-5">
             {/* Left — Ticket Info */}
-            <div className="md:col-span-2 relative overflow-hidden p-6 md:p-8">
+            <div className="md:col-span-2 relative overflow-hidden p-5 md:p-8">
               <div className="absolute inset-0 bg-gradient-to-br from-[#E63946] to-[#FFB703] opacity-90" />
-              <div className="absolute top-4 right-4 w-20 h-20 rounded-full border border-white/10" />
-              <div className="absolute bottom-8 left-4 w-12 h-12 rounded-full border border-white/10" />
+              <div className="absolute top-4 right-4 w-16 h-16 md:w-20 md:h-20 rounded-full border border-white/10" />
+              <div className="absolute bottom-6 md:bottom-8 left-4 w-10 h-10 md:w-12 md:h-12 rounded-full border border-white/10" />
 
               <div className="relative z-10 h-full flex flex-col justify-between">
                 <div>
-                  <p className="text-white/60 text-[10px] font-semibold uppercase tracking-widest mb-1">Digital Star</p>
-                  <h3 className="text-xl font-extrabold text-white mb-1 tracking-tight">Entry Pass</h3>
-                  <p className="text-3xl font-black text-white mb-6" style={{ fontFamily: "var(--font-caveat)" }}>₹199</p>
+                  <p className="text-white/60 text-[9px] md:text-[10px] font-semibold uppercase tracking-widest mb-1">Digital Star</p>
+                  <h3 className="text-lg md:text-xl font-extrabold text-white mb-1 tracking-tight">Entry Pass</h3>
+                  <p className="text-2xl md:text-3xl font-black text-white mb-4 md:mb-6" style={{ fontFamily: "var(--font-caveat)" }}>₹199</p>
 
-                  <ul className="space-y-3">
+                  <ul className="space-y-2 md:space-y-3">
                     {["Full Event Access", "Creator Sessions", "Networking Zone", "Meet Like-minded People"].map((b, i) => (
-                      <li key={i} className="flex items-center gap-3 text-white/90 text-sm font-medium">
-                        <CheckCircle2 className="w-4 h-4 text-white flex-shrink-0" />
+                      <li key={i} className="flex items-center gap-2 md:gap-3 text-white/90 text-[13px] md:text-sm font-medium">
+                        <CheckCircle2 className="w-3.5 h-3.5 md:w-4 md:h-4 text-white flex-shrink-0" />
                         <span>{b}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
 
-                <div className="mt-10 pt-6 border-t border-white/20">
-                  <p className="text-white/50 text-[10px] font-semibold uppercase tracking-widest">Admit One</p>
+                <div className="mt-8 md:mt-10 pt-4 md:pt-6 border-t border-white/20">
+                  <p className="text-white/50 text-[9px] md:text-[10px] font-semibold uppercase tracking-widest">Admit One</p>
                 </div>
               </div>
             </div>
 
             {/* Right — Interactive Flow */}
-            <div className="md:col-span-3 p-6 md:p-8 min-h-[380px] flex items-center">
+            <div className="md:col-span-3 p-5 md:p-8 min-h-[340px] md:min-h-[380px] flex items-center">
               <AnimatePresence mode="wait">
                 {step === "details" && (
                   <motion.div
@@ -102,13 +102,13 @@ export default function TicketSection() {
                     initial={{ opacity: 0, x: 20 }}
                     animate={{ opacity: 1, x: 0 }}
                     exit={{ opacity: 0, x: -20 }}
-                    className="w-full text-center space-y-6"
+                    className="w-full text-center space-y-4 md:space-y-6"
                   >
-                    <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#E63946]/20 to-[#FFB703]/20 flex items-center justify-center mx-auto">
-                      <span className="text-3xl">🎟️</span>
+                    <div className="w-12 h-12 md:w-16 md:h-16 rounded-2xl bg-gradient-to-br from-[#E63946]/20 to-[#FFB703]/20 flex items-center justify-center mx-auto">
+                      <span className="text-2xl md:text-3xl">🎟️</span>
                     </div>
-                    <h4 className="text-2xl font-bold text-white tracking-tight">Ready to Join?</h4>
-                    <p className="text-[#94A3B8] text-sm max-w-sm mx-auto">
+                    <h4 className="text-xl md:text-2xl font-bold text-white tracking-tight">Ready to Join?</h4>
+                    <p className="text-[#94A3B8] text-xs md:text-sm max-w-sm mx-auto">
                       Secure your spot at Dhanbad&apos;s biggest creator event. Limited seats available.
                     </p>
                     <button
